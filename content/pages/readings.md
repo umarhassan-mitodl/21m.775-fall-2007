@@ -58,7 +58,7 @@ Unit 1 
 {{< tdclose >}}{{< tdopen >}}
 Introduction and overview
 {{< tdclose >}}{{< tdopen >}}
-[Wild Style](http://www.imdb.com/title/tt0084904/) (Charlie Ahearn, 1983)
+{{% resource_link "d0dc7208-97fd-46c1-9aac-d5914c319a9e" "Wild Style" %}} (Charlie Ahearn, 1983)
 {{< tdclose >}}{{< tdopen >}}
 
 Watkins. Prologue, Introduction, Chapter One, Nine, Epilogue (pp. 1-55; 229-259).
@@ -84,13 +84,13 @@ Unit 2 
 Dance
 {{< tdclose >}}{{< tdopen >}}
 
-[The Freshest Kids: A History of the B-Boy](http://www.imdb.com/title/tt0361638/) (Israel, 2002)
+{{% resource_link "fe27fbf6-ee74-4501-9a03-0299b7e8de92" "The Freshest Kids: A History of the B-Boy" %}} (Israel, 2002)
 
-[Everybody Dance Now](http://www.imdb.com/title/tt0319386/) (documentary for PBS series *Dance In America/Great Performances*, 1991)
+{{% resource_link "202744a1-785b-4e7b-b9f1-1206fc524ae8" "Everybody Dance Now" %}} (documentary for PBS series *Dance In America/Great Performances*, 1991)
 
 ### Supplementary
 
-[Rhyme and Reason](http://www.imdb.com/title/tt0120014/) (Peter Spirer, 1997)
+{{% resource_link "def94147-cc6e-4aca-9d51-a357ef2a9a81" "Rhyme and Reason" %}} (Peter Spirer, 1997)
 
 {{< tdclose >}}{{< tdopen >}}
 
@@ -114,14 +114,14 @@ Unit 3 
 {{< tdclose >}}{{< tdopen >}}
 Graffiti, fashion, and visual culture
 {{< tdclose >}}{{< tdopen >}}
-[Style Wars](http://www.imdb.com/title/tt0177262/) (Tony Silver and Harry Chalfant, 1983) in class
+{{% resource_link "90d5a105-2311-4882-9bfb-fa3a38324845" "Style Wars" %}} (Tony Silver and Harry Chalfant, 1983) in class
 {{< tdclose >}}{{< tdopen >}}
 
 Austin, Joe. "Taking The Trains: The Formation and Structure of 'Writing Culture' in the Early 1970s" and "The Walls and the World: Writing Culture, 1982-1990." *Taking the Train: How Graffiti Art Became an Urban Crisis in New York City*. New York, NY: Columbia University Press, 2001, pp. 38-74, and 227-267. ISBN: 9780231111430.
 
 Wimsatt, William Upski. "Suckers Don't Last a Minute: Good Rhyme, Bad Theory" and "Hip-Hop is Supposed to Eliminate Itself." In *Bomb the Suburbs*. New York, NY: Soft Skull Press, 1995, pp. 145-155. ISBN: 9780964385504.
 
-Specter, Michael. "I Am Fashion: Puff Daddy Packages His World." *The New Yorker*. September 9, 2002, pp. 116-127. ([PDF - 5.2 MB](http://www.michaelspecter.com/wp-content/uploads/puffdaddy.pdf))
+Specter, Michael. "I Am Fashion: Puff Daddy Packages His World." *The New Yorker*. September 9, 2002, pp. 116-127. ({{% resource_link "e2fdd433-9507-4c3d-9c14-2a2222ac970d" "PDF - 5.2 MB" %}})
 
 ### Supplementary
 
@@ -139,7 +139,7 @@ Unit 4 
 {{< tdclose >}}{{< tdopen >}}
 Sex and sexuality
 {{< tdclose >}}{{< tdopen >}}
-[Hip Hop: Beyond Beats and Rhymes](http://www.pbs.org/independentlens/hiphop/) (Byron Hurt, 2005)
+{{% resource_link "e93596b8-0dc2-4425-a059-da05b28176bc" "Hip Hop: Beyond Beats and Rhymes" %}} (Byron Hurt, 2005)
 {{< tdclose >}}{{< tdopen >}}
 
 DeFrantz, Thomas. "Hip Hop Sexualities." In *Handbook of the New Sexuality Studies*. Edited by Steven Seidman, Chet Meeks, and Nancy Fischer. New York, NY: Routledge Press, 2006. ISBN: 9780415386487.
@@ -164,7 +164,7 @@ Unit 5 
 {{< tdclose >}}{{< tdopen >}}
 Anarchy and activism
 {{< tdclose >}}{{< tdopen >}}
-[Rhyme and Reason](http://www.imdb.com/title/tt0120014/) (Peter Spirer, 1997) in class
+{{% resource_link "def94147-cc6e-4aca-9d51-a357ef2a9a81" "Rhyme and Reason" %}} (Peter Spirer, 1997) in class
 {{< tdclose >}}{{< tdopen >}}
 
 Watkins. Chapters 5, 6, and 7, pp. 143-205.
@@ -202,9 +202,9 @@ Unit 6 
 Misogyny and feminism
 {{< tdclose >}}{{< tdopen >}}
 
-[Nobody Knows My Name](http://www.wmm.com/filmcatalog/pages/c516.shtml) (Rachel Raimist, 1999)
+{{% resource_link "b17e1f3a-7305-49af-a871-a962af11e410" "Nobody Knows My Name" %}} (Rachel Raimist, 1999)
 
-[Freestyle: The Art of Rhyme](http://www.imdb.com/title/tt0262424/) (Kevin Fitzgerald, 2000)
+{{% resource_link "526152d7-18fa-4454-9466-5e62b34b4790" "Freestyle: The Art of Rhyme" %}} (Kevin Fitzgerald, 2000)
 
 {{< tdclose >}}{{< tdopen >}}
 
@@ -259,7 +259,7 @@ Unit 8 
 {{< tdclose >}}{{< tdopen >}}
 Globalization
 {{< tdclose >}}{{< tdopen >}}
-[Resistencia: Hip-Hop in Colombia](http://www.tomfeiling.com/documentary.html) (Tom Feiling, 2002)
+{{% resource_link "5d46a4a3-ef5f-49a9-aa47-ef60a5f7d8b1" "Resistencia: Hip-Hop in Colombia" %}} (Tom Feiling, 2002)
 {{< tdclose >}}{{< tdopen >}}
 
 Condry, Ian. "A History of Japanese Hip Hop: Street Dance, Club Scene, Pop Market." In *Global Noise: Global Noise: Rap and Hip Hop Outside the USA*. Edited by Tony Mitchell. Middlebury, VT: University Press of New England, 2002. pp. 222-247. ISBN: 9780819565020.
@@ -276,12 +276,12 @@ Unit 9 
 {{< tdclose >}}{{< tdopen >}}
 DJ'ing and musicality
 {{< tdclose >}}{{< tdopen >}}
-[Scratch](http://www.imdb.com/title/tt0143861/) (Doug Pray, 2001)
+{{% resource_link "d7b3596e-4f96-42fa-964f-4fd0c98c7467" "Scratch" %}} (Doug Pray, 2001)
 {{< tdclose >}}{{< tdopen >}}
 
 London. "Transmaterializing the Breakbeat" and "Virtualizing the Breakbeat." pp. 13-25; 67-77.
 
-Explore [Battle sounds](http://www.battlesounds.com/)
+Explore {{% resource_link "02fe5f37-8cf1-4e3f-b6c6-576cbb01ed89" "Battle sounds" %}}
 
 {{< tdclose >}}{{< tdopen >}}
 
@@ -304,7 +304,7 @@ London. "Motion Capture," pp. 175-193.
 
 ### Supplementary
 
-Lovink, Geert. "['Everything was to be done. All the adventures are still there.' A Speculative Dialogue with Kodwo Eshun](http://www.heise.de/tp/r4/artikel/6/6902/1.html)."
+Lovink, Geert. "{{% resource_link "94c23fa8-de3f-4868-9293-7509e6b8a751" "'Everything was to be done. All the adventures are still there.' A Speculative Dialogue with Kodwo Eshun" %}}."
 
 {{< tdclose >}}{{< tdopen >}}
  
@@ -315,15 +315,15 @@ Unit 11 
 Whiteness
 {{< tdclose >}}{{< tdopen >}}
 
-[Jails, Hospitals, Hip Hop](http://www.imdb.com/title/tt0210130/) (Mark Benjamin, Danny Hoch, 2002)
+{{% resource_link "4c2f869e-b189-46ea-be8a-720d06b24172" "Jails, Hospitals, Hip Hop" %}} (Mark Benjamin, Danny Hoch, 2002)
 
 ### Supplementary
 
-[Black and White](http://imdb.com/title/tt0165643/) (2000)
+{{% resource_link "0b2d3d2f-2ed0-47da-ba6a-3ef50a4d7efb" "Black and White" %}} (2000)
 
-[Bulworth](http://imdb.com/title/tt0118798/) (1998)
+{{% resource_link "55709ac1-7a2d-477c-a597-89ac2e51947d" "Bulworth" %}} (1998)
 
-[8 Mile](http://imdb.com/title/tt0298203/) (2002)
+{{% resource_link "2b0b0b74-1548-4d02-b24a-d9a67ea9dfb2" "8 Mile" %}} (2002)
 
 {{< tdclose >}}{{< tdopen >}}
 
@@ -356,7 +356,7 @@ Underground
 
 Usher, Carlton A. "Underground Hip Hop Culture" In *A Rhyme is a Terrible Thing To Waste*. Trenton, NJ: Africa World Press, Inc., 2005. ISBN: 9781592213184.
 
-Explore Underground Hip Hop and [Hip-Hop Linguistics](http://www.hiphoplinguistics.com/)
+Explore Underground Hip Hop and {{% resource_link "fa935f75-6e0c-4465-8fd3-04423fea6daf" "Hip-Hop Linguistics" %}}
 
 {{< tdclose >}}{{< tdopen >}}
 
