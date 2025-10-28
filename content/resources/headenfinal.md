@@ -5,8 +5,6 @@ description: 'Example of a completed student project: "Can Hip Hop be the Same W
 file: /courses/21m-775-hip-hop-fall-2007/1e0f91d135677e1218231b2ae682530b_headenfinal.pdf
 file_size: 69995
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
